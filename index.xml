@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>The Daily UW (scraped feed)</title>
+    <link>https://www.dailyuw.com/</link>
+    <description>Auto-scraped “latest articles” from Daily UW</description>
+
+    <!-- Example item (you must generate items programmatically) -->
+    <item>
+      <title>UW to renovate the Haring Center for Inclusive Education</title>
+      <link>https://www.dailyuw.com/news/article_07693326-a65c-11eb-968a-9be7ba332c12.html</link>
+      <pubDate>Wed, 05 May 2021 12:00:00 GMT</pubDate>
+      <description>Summary or first few lines of the article…</description>
+      <guid>https://www.dailyuw.com/news/article_07693326-a65c-11eb-968a-9be7ba332c12.html</guid>
+    </item>
+
+    <!-- More <item> entries here -->
+  </channel>
+</rss>
